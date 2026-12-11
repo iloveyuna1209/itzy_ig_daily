@@ -1,5 +1,5 @@
 window.VIDEOS_DATA = {
-  "updatedAt": "2026-12-08 22:59",
+  "updatedAt": "2026-12-12 04:19",
   "videos": [
     {
       "videoId": "3o_68WV9VeQ",
@@ -12,7 +12,7 @@ window.VIDEOS_DATA = {
       "members": [
         "chaeryeong"
       ],
-      "memberSource": "keyword"
+      "memberSource": "gemini-video"
     },
     {
       "videoId": "9L-GWtbmt9g",
@@ -23,9 +23,11 @@ window.VIDEOS_DATA = {
       "publishedDate": "2026-12-04",
       "url": "https://www.youtube.com/watch?v=9L-GWtbmt9g",
       "members": [
-        "chaeryeong"
+        "yeji",
+        "chaeryeong",
+        "yuna"
       ],
-      "memberSource": "keyword"
+      "memberSource": "gemini-video"
     },
     {
       "videoId": "i3MnAdudhxM",
@@ -51,7 +53,7 @@ window.VIDEOS_DATA = {
       "members": [
         "ryujin"
       ],
-      "memberSource": "keyword"
+      "memberSource": "gemini-video"
     },
     {
       "videoId": "c0ft5iPAQPM",
@@ -62,9 +64,9 @@ window.VIDEOS_DATA = {
       "publishedDate": "2026-11-27",
       "url": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
       "members": [
-        "chaeryeong"
+        "itzy"
       ],
-      "memberSource": "keyword"
+      "memberSource": "gemini-video"
     }
   ]
 };
