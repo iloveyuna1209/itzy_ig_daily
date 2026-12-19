@@ -1,6 +1,19 @@
 window.VIDEOS_DATA = {
-  "updatedAt": "2026-12-08 22:59",
+  "updatedAt": "2026-12-19 17:47",
   "videos": [
+    {
+      "videoId": "tpr_l6wK2yo",
+      "title": "[ITZY?ITZY!] EP 280 | 2026 Asia Artist Awards",
+      "channelName": "ITZY",
+      "channelHandle": "@ITZY",
+      "publishedAt": "2026-12-15 16:59",
+      "publishedDate": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=tpr_l6wK2yo",
+      "members": [
+        "itzy"
+      ],
+      "memberSource": "keyword"
+    },
     {
       "videoId": "3o_68WV9VeQ",
       "title": "[ITZY?ITZY!] EP 279 | Chaeryeong RAIVE commercial",
@@ -50,19 +63,6 @@ window.VIDEOS_DATA = {
       "url": "https://www.youtube.com/watch?v=Y8IQx19USKA",
       "members": [
         "ryujin"
-      ],
-      "memberSource": "keyword"
-    },
-    {
-      "videoId": "c0ft5iPAQPM",
-      "title": "럽식 4일 l CHAERYEONG \"Lovesick\" BEHIND #1",
-      "channelName": "ITZY",
-      "channelHandle": "@ITZY",
-      "publishedAt": "2026-11-27 17:59",
-      "publishedDate": "2026-11-27",
-      "url": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
-      "members": [
-        "chaeryeong"
       ],
       "memberSource": "keyword"
     }
