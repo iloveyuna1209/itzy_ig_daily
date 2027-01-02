@@ -1,68 +1,68 @@
 window.VIDEOS_DATA = {
-  "updatedAt": "2026-12-08 22:59",
+  "updatedAt": "2027-01-02 19:00",
   "videos": [
     {
-      "videoId": "3o_68WV9VeQ",
-      "title": "[ITZY?ITZY!] EP 279 | Chaeryeong RAIVE commercial",
+      "videoId": "fa-rGDrpm7g",
+      "title": "붉은 양의 해, 올해도 행복할 거양 🐑 | 2027 Greetings from ITZY",
       "channelName": "ITZY",
       "channelHandle": "@ITZY",
-      "publishedAt": "2026-12-08 16:59",
-      "publishedDate": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=3o_68WV9VeQ",
+      "publishedAt": "2026-12-31 23:00",
+      "publishedDate": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=fa-rGDrpm7g",
       "members": [
-        "chaeryeong"
+        "itzy"
       ],
-      "memberSource": "keyword"
+      "memberSource": "gemini-video"
     },
     {
-      "videoId": "9L-GWtbmt9g",
-      "title": "럽식 3일 l CHAERYEONG \"Lovesick\" BEHIND #2",
+      "videoId": "VjGe7Dd2O3A",
+      "title": "IT’ZZZ S3 EP.01 | I Can Hear Your Voice ⚡ITZY Telepathy⚡",
       "channelName": "ITZY",
       "channelHandle": "@ITZY",
-      "publishedAt": "2026-12-04 18:00",
-      "publishedDate": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=9L-GWtbmt9g",
-      "members": [
-        "chaeryeong"
-      ],
-      "memberSource": "keyword"
-    },
-    {
-      "videoId": "i3MnAdudhxM",
-      "title": "[Harvestrip] Report_2 | If you’re left wanting more, here you go!",
-      "channelName": "ITZY",
-      "channelHandle": "@ITZY",
-      "publishedAt": "2026-12-03 17:00",
-      "publishedDate": "2026-12-03",
-      "url": "https://www.youtube.com/watch?v=i3MnAdudhxM",
+      "publishedAt": "2026-12-31 17:00",
+      "publishedDate": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=VjGe7Dd2O3A",
       "members": [
         "itzy"
       ],
       "memberSource": "keyword"
     },
     {
-      "videoId": "Y8IQx19USKA",
-      "title": "[ITZY?ITZY!] EP 278 | Ryujin Harper’s BAZAAR X New Balance photoshoot",
+      "videoId": "rtYj6cZE6ww",
+      "title": "[ITZY? ITZY!] EP 282 | 2027 Season’s Greetings",
       "channelName": "ITZY",
       "channelHandle": "@ITZY",
-      "publishedAt": "2026-12-01 17:00",
-      "publishedDate": "2026-12-01",
-      "url": "https://www.youtube.com/watch?v=Y8IQx19USKA",
+      "publishedAt": "2026-12-29 16:59",
+      "publishedDate": "2026-12-29",
+      "url": "https://www.youtube.com/watch?v=rtYj6cZE6ww",
       "members": [
-        "ryujin"
+        "itzy"
       ],
       "memberSource": "keyword"
     },
     {
-      "videoId": "c0ft5iPAQPM",
-      "title": "럽식 4일 l CHAERYEONG \"Lovesick\" BEHIND #1",
+      "videoId": "c4fkX-laAZU",
+      "title": "ITZY 3RD WORLD TOUR 'TUNNEL VISION' in SEOUL DVD & BLU-RAY PREVIEW",
       "channelName": "ITZY",
       "channelHandle": "@ITZY",
-      "publishedAt": "2026-11-27 17:59",
-      "publishedDate": "2026-11-27",
-      "url": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
+      "publishedAt": "2026-12-28 12:29",
+      "publishedDate": "2026-12-28",
+      "url": "https://www.youtube.com/watch?v=c4fkX-laAZU",
       "members": [
-        "chaeryeong"
+        "itzy"
+      ],
+      "memberSource": "keyword"
+    },
+    {
+      "videoId": "kPbWv12vVSQ",
+      "title": "ITZY \"IT’ZZZ\" Season 3",
+      "channelName": "ITZY",
+      "channelHandle": "@ITZY",
+      "publishedAt": "2026-12-24 17:00",
+      "publishedDate": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=kPbWv12vVSQ",
+      "members": [
+        "itzy"
       ],
       "memberSource": "keyword"
     }
